@@ -1,0 +1,5 @@
+
+opencv-python
+numpy
+# Optional for phone detection (uncomment after installing):
+# ultralytics
